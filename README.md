@@ -1,7 +1,7 @@
 # telechargement
 
 🟨 **Catégorie :** Utilitaires  
-📁 **Secteur :** Nouvelles catégories — Téléchargement  
+📁 **Secteur :** Nouvelles catégories consolidées — Téléchargement  
 🔗 **Lien :** https://github.com/secouworld/telechargement
 
 ## Description
@@ -25,7 +25,7 @@ Outils de gestion de téléchargements légitimes et de fichiers.
 ## Classement et suivi
 
 - **Catégorie :** Utilitaires
-- **Secteur :** Nouvelles catégories — Téléchargement
+- **Secteur :** Nouvelles catégories consolidées — Téléchargement
 - **Lien :** https://github.com/secouworld/telechargement
 - **Description :** Outils de gestion de téléchargements légitimes et de fichiers.
 

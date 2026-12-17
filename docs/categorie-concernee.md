@@ -1,4 +1,4 @@
-# Nouvelles catégories — Téléchargement
+# Nouvelles catégories consolidées — Téléchargement
 
 Outils de gestion de téléchargements légitimes et de fichiers.
 
