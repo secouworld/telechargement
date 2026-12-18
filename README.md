@@ -19,8 +19,16 @@ Outils de gestion de téléchargements légitimes et de fichiers.
 - `scripts/` : squelette utilitaire (Utilitaires)
 - `assets/` : emplacement de ressources (Autre)
 
-## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+## État
+Le gestionnaire de tâches de téléchargement prévu n’est pas implémenté.
+Le dépôt contient un script local qui compare la somme SHA-256 d’un fichier
+avec une valeur de référence fournie par l’utilisateur.
+
+## Guide pratique
+- [Télécharger et contrôler un fichier](TUTORIEL.md)
+- [Vérificateur PowerShell SHA-256](scripts/Test-DownloadHash.ps1)
+
+Le script n’effectue aucun téléchargement, installation ou lancement.
 
 ## Classement et suivi
 
